@@ -1,0 +1,23 @@
+max_parallel: 4
+
+jobs:
+  - id: 1
+    command: "echo 'job 1: done'; sleep 1"
+
+  - id: 2
+    command: "echo 'job 2: done'; sleep 1"
+
+  - id: 3
+    command: "echo 'job 3: done'; sleep 1"
+
+  - id: 4
+    command: "echo 'job 4: running for 30 seconds'; sleep 30"
+    depends_on: [1, 2]
+
+  - id: 5
+    command: "echo 'job 5: failing'; sleep 1; exit 7"
+    depends_on: [3]
+
+  - id: 6
+    command: "echo 'job 6: must not start'"
+    depends_on: [4, 5]
