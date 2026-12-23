@@ -1,0 +1,2231 @@
+506425 execve("./build/dag_scheduler", ["./build/dag_scheduler", "examples/dag.yaml"], 0xffffd9597640 /* 63 vars */) = 0
+506425 brk(NULL)                        = 0xc775e1716000
+506425 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfbb74a1a4000
+506425 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+506425 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+506425 fstat(3, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506425 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xfbb74a15c000
+506425 close(3)                         = 0
+506425 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libyaml-cpp.so.0.8", O_RDONLY|O_CLOEXEC) = 3
+506425 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506425 fstat(3, {st_mode=S_IFREG|0644, st_size=330432, ...}) = 0
+506425 mmap(NULL, 465136, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbb74a0ea000
+506425 mmap(0xfbb74a0f0000, 399600, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xfbb74a0f0000
+506425 munmap(0xfbb74a0ea000, 24576)    = 0
+506425 munmap(0xfbb74a152000, 39152)    = 0
+506425 mprotect(0xfbb74a136000, 102400, PROT_NONE) = 0
+506425 mmap(0xfbb74a14f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4f000) = 0xfbb74a14f000
+506425 mmap(0xfbb74a151000, 2288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfbb74a151000
+506425 close(3)                         = 0
+506425 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3
+506425 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506425 fstat(3, {st_mode=S_IFREG|0644, st_size=2699072, ...}) = 0
+506425 mmap(NULL, 2781320, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbb749e48000
+506425 mmap(0xfbb749e50000, 2715784, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xfbb749e50000
+506425 munmap(0xfbb749e48000, 32768)    = 0
+506425 munmap(0xfbb74a0e8000, 28808)    = 0
+506425 mprotect(0xfbb74a0c7000, 40960, PROT_NONE) = 0
+506425 mmap(0xfbb74a0d1000, 73728, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x281000) = 0xfbb74a0d1000
+506425 mmap(0xfbb74a0e3000, 16520, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfbb74a0e3000
+506425 close(3)                         = 0
+506425 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+506425 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506425 fstat(3, {st_mode=S_IFREG|0644, st_size=133776, ...}) = 0
+506425 mmap(NULL, 263072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbb749e0f000
+506425 mmap(0xfbb749e10000, 197536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xfbb749e10000
+506425 munmap(0xfbb749e0f000, 4096)     = 0
+506425 munmap(0xfbb749e41000, 58272)    = 0
+506425 mprotect(0xfbb749e2f000, 65536, PROT_NONE) = 0
+506425 mmap(0xfbb749e3f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0xfbb749e3f000
+506425 close(3)                         = 0
+506425 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+506425 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506425 fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506425 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbb749c32000
+506425 mmap(0xfbb749c40000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xfbb749c40000
+506425 munmap(0xfbb749c32000, 57344)    = 0
+506425 munmap(0xfbb749e0e000, 7744)     = 0
+506425 mprotect(0xfbb749de9000, 81920, PROT_NONE) = 0
+506425 mmap(0xfbb749dfd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000) = 0xfbb749dfd000
+506425 mmap(0xfbb749e02000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfbb749e02000
+506425 close(3)                         = 0
+506425 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+506425 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506425 fstat(3, {st_mode=S_IFREG|0644, st_size=723144, ...}) = 0
+506425 mmap(NULL, 851992, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbb749b6f000
+506425 mmap(0xfbb749b70000, 786456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xfbb749b70000
+506425 munmap(0xfbb749b6f000, 4096)     = 0
+506425 munmap(0xfbb749c31000, 57368)    = 0
+506425 mprotect(0xfbb749c1f000, 65536, PROT_NONE) = 0
+506425 mmap(0xfbb749c2f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xaf000) = 0xfbb749c2f000
+506425 close(3)                         = 0
+506425 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfbb74a1a2000
+506425 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfbb74a1a0000
+506425 set_tid_address(0xfbb74a1a0448)  = 506425
+506425 set_robust_list(0xfbb74a1a0100, 24) = 0
+506425 rseq(0xfbb74a1a0800, 0x21, 0, 0xd428bc00) = 0
+506425 mprotect(0xfbb749dfd000, 12288, PROT_READ) = 0
+506425 mprotect(0xfbb749c2f000, 4096, PROT_READ) = 0
+506425 mprotect(0xfbb749e3f000, 4096, PROT_READ) = 0
+506425 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfbb74a19e000
+506425 mprotect(0xfbb74a0d1000, 61440, PROT_READ) = 0
+506425 mprotect(0xfbb74a14f000, 4096, PROT_READ) = 0
+506425 mprotect(0xc775a1b2f000, 4096, PROT_READ) = 0
+506425 mprotect(0xfbb74a1ac000, 8192, PROT_READ) = 0
+506425 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506425 getrandom("\x65\xfd\xf8\x8f\xc9\x3e\x75\x64", 8, GRND_NONBLOCK) = 8
+506425 munmap(0xfbb74a15c000, 73291)    = 0
+506425 futex(0xfbb74a0e38dc, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+506425 brk(NULL)                        = 0xc775e1716000
+506425 brk(0xc775e1800000)              = 0xc775e1800000
+506425 rt_sigaction(SIGINT, {sa_handler=0xc775a1af4180, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+506425 rt_sigaction(SIGTERM, {sa_handler=0xc775a1af4180, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+506425 openat(AT_FDCWD, "examples/dag.yaml", O_RDONLY) = 3
+506425 read(3, "max_parallel: 4\nmutexes: [mutex_"..., 8191) = 611
+506425 read(3, "", 8191)                = 0
+506425 read(3, "", 8191)                = 0
+506425 close(3)                         = 0
+506425 fstat(1, {st_mode=S_IFCHR|0600, st_rdev=makedev(0x88, 0), ...}) = 0
+506425 write(1, "[scheduler] DAG valid: jobs=6 ma"..., 45) = 45
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506425 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+506425 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+506426 set_robust_list(0xfbb74a1a0100, 24 <unfinished ...>
+506425 <... clone resumed>, child_tidptr=0xfbb74a1a00f0) = 506426
+506426 <... set_robust_list resumed>)   = 0
+506425 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506426 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506425 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506425 setpgid(506426, 506426)          = 0
+506426 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506426 setpgid(0, 0 <unfinished ...>
+506425 write(1, "[scheduler] START job=1 pid=5064"..., 35 <unfinished ...>
+506426 <... setpgid resumed>)           = 0
+506426 execve("/bin/sh", ["sh", "-c", "echo 'job 1: start'; sleep 1; ec"...], 0xfffffc617000 /* 63 vars */ <unfinished ...>
+506425 <... write resumed>)             = 35
+506426 <... execve resumed>)            = 0
+506425 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+506425 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+506426 brk(NULL)                        = 0xb0aa65f10000
+506426 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf924bf31a000
+506427 set_robust_list(0xfbb74a1a0100, 24) = 0
+506427 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506426 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK <unfinished ...>
+506425 <... clone resumed>, child_tidptr=0xfbb74a1a00f0) = 506427
+506427 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506427 setpgid(0, 0 <unfinished ...>
+506426 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506425 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+506427 <... setpgid resumed>)           = 0
+506426 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+506425 setpgid(506427, 506427 <unfinished ...>
+506427 execve("/bin/sh", ["sh", "-c", "echo 'job 2: start'; sleep 1; ec"...], 0xfffffc617000 /* 63 vars */ <unfinished ...>
+506425 <... setpgid resumed>)           = 0
+506426 <... openat resumed>)            = 3
+506426 fstat(3, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506426 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xf924bf2d2000
+506426 close(3)                         = 0
+506425 write(1, "[scheduler] START job=2 pid=5064"..., 35 <unfinished ...>
+506426 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506425 <... write resumed>)             = 35
+506426 <... openat resumed>)            = 3
+506425 rt_sigprocmask(SIG_BLOCK, ~[] <unfinished ...>
+506426 read(3 <unfinished ...>
+506425 <... rt_sigprocmask resumed>, [], 8) = 0
+506426 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506425 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+506426 fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506426 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf924bf0f4000
+506426 mmap(0xf924bf100000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf924bf100000
+506425 <... clone resumed>, child_tidptr=0xfbb74a1a00f0) = 506428
+506428 set_robust_list(0xfbb74a1a0100, 24 <unfinished ...>
+506425 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506428 <... set_robust_list resumed>)   = 0
+506427 <... execve resumed>)            = 0
+506426 munmap(0xf924bf0f4000, 49152 <unfinished ...>
+506428 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506426 <... munmap resumed>)            = 0
+506425 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506427 brk(NULL <unfinished ...>
+506426 munmap(0xf924bf2ce000, 15936 <unfinished ...>
+506425 setpgid(506428, 506428 <unfinished ...>
+506428 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506427 <... brk resumed>)               = 0xc172f1880000
+506428 setpgid(0, 0 <unfinished ...>
+506426 <... munmap resumed>)            = 0
+506425 <... setpgid resumed>)           = 0
+506427 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506426 mprotect(0xf924bf2a9000, 81920, PROT_NONE) = 0
+506425 write(1, "[scheduler] START job=3 pid=5064"..., 35 <unfinished ...>
+506427 <... mmap resumed>)              = 0xe98736369000
+506426 mmap(0xf924bf2bd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000 <unfinished ...>
+506428 <... setpgid resumed>)           = 0
+506425 <... write resumed>)             = 35
+506428 execve("/bin/sh", ["sh", "-c", "echo 'job 3: start'; sleep 1; ec"...], 0xfffffc617000 /* 63 vars */ <unfinished ...>
+506427 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK <unfinished ...>
+506426 <... mmap resumed>)              = 0xf924bf2bd000
+506426 mmap(0xf924bf2c2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xf924bf2c2000
+506426 close(3)                         = 0
+506426 set_tid_address(0xf924bf31b3c8)  = 506426
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000} <unfinished ...>
+506427 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506428 <... execve resumed>)            = 0
+506427 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+506426 set_robust_list(0xf924bf31b080, 24 <unfinished ...>
+506428 brk(NULL <unfinished ...>
+506427 <... openat resumed>)            = 3
+506426 <... set_robust_list resumed>)   = 0
+506428 <... brk resumed>)               = 0xb7504f88f000
+506427 fstat(3 <unfinished ...>
+506426 rseq(0xf924bf31b780, 0x21, 0, 0xd428bc00 <unfinished ...>
+506428 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506427 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506426 <... rseq resumed>)              = 0
+506428 <... mmap resumed>)              = 0xf910978c1000
+506427 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+506426 mprotect(0xf924bf2bd000, 12288, PROT_READ <unfinished ...>
+506428 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+506427 <... mmap resumed>)              = 0xe98736321000
+506426 <... mprotect resumed>)          = 0
+506428 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+506427 close(3 <unfinished ...>
+506426 mprotect(0xb0aa5e1de000, 8192, PROT_READ <unfinished ...>
+506428 <... openat resumed>)            = 3
+506428 fstat(3 <unfinished ...>
+506427 <... close resumed>)             = 0
+506426 <... mprotect resumed>)          = 0
+506428 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506427 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506428 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xf91097879000
+506427 <... openat resumed>)            = 3
+506426 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506428 close(3 <unfinished ...>
+506426 <... mmap resumed>)              = 0xf924bf318000
+506426 mprotect(0xf924bf322000, 8192, PROT_READ <unfinished ...>
+506428 <... close resumed>)             = 0
+506427 read(3 <unfinished ...>
+506426 <... mprotect resumed>)          = 0
+506428 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506427 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506426 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506428 <... openat resumed>)            = 3
+506427 fstat(3 <unfinished ...>
+506428 read(3 <unfinished ...>
+506427 <... fstat resumed>, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506426 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506428 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506428 fstat(3 <unfinished ...>
+506427 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506426 getrandom( <unfinished ...>
+506428 <... fstat resumed>, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506427 <... mmap resumed>)              = 0xe98736143000
+506426 <... getrandom resumed>"\x4f\xd5\xd9\xd1\x63\xf1\xff\x73", 8, GRND_NONBLOCK) = 8
+506428 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506427 mmap(0xe98736150000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506426 munmap(0xf924bf2d2000, 73291 <unfinished ...>
+506428 <... mmap resumed>)              = 0xf9109769b000
+506427 <... mmap resumed>)              = 0xe98736150000
+506426 <... munmap resumed>)            = 0
+506428 mmap(0xf910976a0000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506427 munmap(0xe98736143000, 53248 <unfinished ...>
+506426 getuid( <unfinished ...>
+506428 <... mmap resumed>)              = 0xf910976a0000
+506427 <... munmap resumed>)            = 0
+506426 <... getuid resumed>)            = 1000
+506428 munmap(0xf9109769b000, 20480 <unfinished ...>
+506427 munmap(0xe9873631e000, 11840 <unfinished ...>
+506426 getgid( <unfinished ...>
+506428 <... munmap resumed>)            = 0
+506427 <... munmap resumed>)            = 0
+506428 munmap(0xf9109786e000, 44608 <unfinished ...>
+506427 mprotect(0xe987362f9000, 81920, PROT_NONE <unfinished ...>
+506428 <... munmap resumed>)            = 0
+506427 <... mprotect resumed>)          = 0
+506426 <... getgid resumed>)            = 1000
+506428 mprotect(0xf91097849000, 81920, PROT_NONE <unfinished ...>
+506427 mmap(0xe9873630d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000 <unfinished ...>
+506428 <... mprotect resumed>)          = 0
+506428 mmap(0xf9109785d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000 <unfinished ...>
+506427 <... mmap resumed>)              = 0xe9873630d000
+506426 getpid( <unfinished ...>
+506428 <... mmap resumed>)              = 0xf9109785d000
+506427 mmap(0xe98736312000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506426 <... getpid resumed>)            = 506426
+506428 mmap(0xf91097862000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506427 <... mmap resumed>)              = 0xe98736312000
+506426 rt_sigaction(SIGCHLD, {sa_handler=0xb0aa5e1c3ca0, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506428 <... mmap resumed>)              = 0xf91097862000
+506427 close(3 <unfinished ...>
+506426 <... rt_sigaction resumed>, NULL, 8) = 0
+506428 close(3 <unfinished ...>
+506427 <... close resumed>)             = 0
+506426 geteuid( <unfinished ...>
+506428 <... close resumed>)             = 0
+506427 set_tid_address(0xe9873636a3c8 <unfinished ...>
+506426 <... geteuid resumed>)           = 1000
+506428 set_tid_address(0xf910978c23c8 <unfinished ...>
+506427 <... set_tid_address resumed>)   = 506427
+506426 brk(NULL <unfinished ...>
+506428 <... set_tid_address resumed>)   = 506428
+506427 set_robust_list(0xe9873636a080, 24 <unfinished ...>
+506426 <... brk resumed>)               = 0xb0aa65f10000
+506426 brk(0xb0aa66000000 <unfinished ...>
+506428 set_robust_list(0xf910978c2080, 24 <unfinished ...>
+506427 <... set_robust_list resumed>)   = 0
+506426 <... brk resumed>)               = 0xb0aa66000000
+506428 <... set_robust_list resumed>)   = 0
+506427 rseq(0xe9873636a780, 0x21, 0, 0xd428bc00 <unfinished ...>
+506426 getppid( <unfinished ...>
+506428 rseq(0xf910978c2780, 0x21, 0, 0xd428bc00 <unfinished ...>
+506427 <... rseq resumed>)              = 0
+506426 <... getppid resumed>)           = 506425
+506428 <... rseq resumed>)              = 0
+506427 mprotect(0xe9873630d000, 12288, PROT_READ <unfinished ...>
+506426 newfstatat(AT_FDCWD, "/home/constantine/Documents/CursProekt" <unfinished ...>
+506428 mprotect(0xf9109785d000, 12288, PROT_READ <unfinished ...>
+506427 <... mprotect resumed>)          = 0
+506426 <... newfstatat resumed>, {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506428 <... mprotect resumed>)          = 0
+506427 mprotect(0xc172efbae000, 8192, PROT_READ <unfinished ...>
+506426 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506426 geteuid( <unfinished ...>
+506427 <... mprotect resumed>)          = 0
+506428 mprotect(0xb7502b71e000, 8192, PROT_READ) = 0
+506427 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506426 <... geteuid resumed>)           = 1000
+506426 getegid( <unfinished ...>
+506428 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506427 <... mmap resumed>)              = 0xe98736367000
+506426 <... getegid resumed>)           = 1000
+506428 <... mmap resumed>)              = 0xf910978bf000
+506427 mprotect(0xe98736371000, 8192, PROT_READ <unfinished ...>
+506426 rt_sigaction(SIGINT, NULL <unfinished ...>
+506428 mprotect(0xf910978c9000, 8192, PROT_READ <unfinished ...>
+506427 <... mprotect resumed>)          = 0
+506426 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506428 <... mprotect resumed>)          = 0
+506428 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506427 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506426 rt_sigaction(SIGINT, {sa_handler=0xb0aa5e1c3ca0, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506427 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506427 getrandom( <unfinished ...>
+506426 <... rt_sigaction resumed>, NULL, 8) = 0
+506428 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506426 rt_sigaction(SIGQUIT, NULL <unfinished ...>
+506428 getrandom( <unfinished ...>
+506427 <... getrandom resumed>"\xe2\xe2\x7f\xe6\xf5\x7f\xd6\x8a", 8, GRND_NONBLOCK) = 8
+506426 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506428 <... getrandom resumed>"\x9e\x3b\x4d\x81\x3a\xd0\xad\x56", 8, GRND_NONBLOCK) = 8
+506427 munmap(0xe98736321000, 73291 <unfinished ...>
+506426 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506428 munmap(0xf91097879000, 73291 <unfinished ...>
+506427 <... munmap resumed>)            = 0
+506426 <... rt_sigaction resumed>, NULL, 8) = 0
+506428 <... munmap resumed>)            = 0
+506427 getuid( <unfinished ...>
+506426 rt_sigaction(SIGTERM, NULL <unfinished ...>
+506427 <... getuid resumed>)            = 1000
+506428 getuid( <unfinished ...>
+506427 getgid( <unfinished ...>
+506428 <... getuid resumed>)            = 1000
+506427 <... getgid resumed>)            = 1000
+506428 getgid( <unfinished ...>
+506427 getpid( <unfinished ...>
+506426 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506428 <... getgid resumed>)            = 1000
+506427 <... getpid resumed>)            = 506427
+506426 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506428 getpid( <unfinished ...>
+506427 rt_sigaction(SIGCHLD, {sa_handler=0xc172efb93ca0, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506428 <... getpid resumed>)            = 506428
+506427 <... rt_sigaction resumed>, NULL, 8) = 0
+506426 <... rt_sigaction resumed>, NULL, 8) = 0
+506428 rt_sigaction(SIGCHLD, {sa_handler=0xb7502b703ca0, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506427 geteuid( <unfinished ...>
+506426 write(1, "job 1: start\n", 13 <unfinished ...>
+506428 <... rt_sigaction resumed>, NULL, 8) = 0
+506427 <... geteuid resumed>)           = 1000
+506426 <... write resumed>)             = 13
+506428 geteuid( <unfinished ...>
+506427 brk(NULL <unfinished ...>
+506426 newfstatat(AT_FDCWD, "/usr/local/sbin/sleep" <unfinished ...>
+506428 <... geteuid resumed>)           = 1000
+506427 <... brk resumed>)               = 0xc172f1880000
+506426 <... newfstatat resumed>, 0xffffe03cd318, 0) = -1 ENOENT (No such file or directory)
+506428 brk(NULL <unfinished ...>
+506427 brk(0xc172f1a00000 <unfinished ...>
+506426 newfstatat(AT_FDCWD, "/usr/local/bin/sleep", 0xffffe03cd318, 0) = -1 ENOENT (No such file or directory)
+506428 <... brk resumed>)               = 0xb7504f88f000
+506427 <... brk resumed>)               = 0xc172f1a00000
+506426 newfstatat(AT_FDCWD, "/usr/sbin/sleep" <unfinished ...>
+506428 brk(0xb7504fa00000 <unfinished ...>
+506427 getppid( <unfinished ...>
+506426 <... newfstatat resumed>, 0xffffe03cd318, 0) = -1 ENOENT (No such file or directory)
+506428 <... brk resumed>)               = 0xb7504fa00000
+506427 <... getppid resumed>)           = 506425
+506426 newfstatat(AT_FDCWD, "/usr/bin/sleep" <unfinished ...>
+506428 getppid( <unfinished ...>
+506427 newfstatat(AT_FDCWD, "/home/constantine/Documents/CursProekt" <unfinished ...>
+506426 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=10643488, ...}, 0) = 0
+506428 <... getppid resumed>)           = 506425
+506427 <... newfstatat resumed>, {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506426 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1], NULL, 8) = 0
+506426 clone(child_stack=0xffffe03cd330, flags=CLONE_VM|CLONE_VFORK|SIGCHLD <unfinished ...>
+506429 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506428 newfstatat(AT_FDCWD, "/home/constantine/Documents/CursProekt" <unfinished ...>
+506427 newfstatat(AT_FDCWD, "." <unfinished ...>
+506429 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506429 execve("/usr/bin/sleep", ["sleep", "1"], 0xb0aa65f13338 /* 63 vars */ <unfinished ...>
+506428 <... newfstatat resumed>, {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506427 <... newfstatat resumed>, {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506426 <... clone resumed>)             = 506429
+506428 newfstatat(AT_FDCWD, "." <unfinished ...>
+506427 geteuid( <unfinished ...>
+506429 <... execve resumed>)            = 0
+506428 <... newfstatat resumed>, {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506427 <... geteuid resumed>)           = 1000
+506426 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506429 brk(NULL <unfinished ...>
+506428 geteuid( <unfinished ...>
+506427 getegid( <unfinished ...>
+506426 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506429 <... brk resumed>)               = 0xb16184f32000
+506429 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506428 <... geteuid resumed>)           = 1000
+506427 <... getegid resumed>)           = 1000
+506426 wait4(-1 <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a087f000
+506428 getegid( <unfinished ...>
+506427 rt_sigaction(SIGINT, NULL <unfinished ...>
+506429 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK <unfinished ...>
+506428 <... getegid resumed>)           = 1000
+506427 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506429 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506428 rt_sigaction(SIGINT, NULL <unfinished ...>
+506427 rt_sigaction(SIGINT, {sa_handler=0xc172efb93ca0, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506429 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+506428 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506427 <... rt_sigaction resumed>, NULL, 8) = 0
+506429 fstat(3 <unfinished ...>
+506428 rt_sigaction(SIGINT, {sa_handler=0xb7502b703ca0, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506427 rt_sigaction(SIGQUIT, NULL <unfinished ...>
+506429 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506428 <... rt_sigaction resumed>, NULL, 8) = 0
+506427 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506429 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xf960a0837000
+506428 rt_sigaction(SIGQUIT, NULL <unfinished ...>
+506427 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506429 close(3 <unfinished ...>
+506428 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506429 <... close resumed>)             = 0
+506428 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506427 <... rt_sigaction resumed>, NULL, 8) = 0
+506429 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libsystemd.so.0", O_RDONLY|O_CLOEXEC <unfinished ...>
+506428 <... rt_sigaction resumed>, NULL, 8) = 0
+506427 rt_sigaction(SIGTERM, NULL <unfinished ...>
+506429 <... openat resumed>)            = 3
+506428 rt_sigaction(SIGTERM, NULL <unfinished ...>
+506427 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506429 read(3 <unfinished ...>
+506428 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506427 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506429 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506428 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506427 <... rt_sigaction resumed>, NULL, 8) = 0
+506429 fstat(3 <unfinished ...>
+506428 <... rt_sigaction resumed>, NULL, 8) = 0
+506429 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=1186224, ...}) = 0
+506428 write(1, "job 3: start\n", 13 <unfinished ...>
+506427 write(1, "job 2: start\n", 13 <unfinished ...>
+506429 mmap(NULL, 1252584, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506428 <... write resumed>)             = 13
+506427 <... write resumed>)             = 13
+506429 <... mmap resumed>)              = 0xf960a0705000
+506429 mmap(0xf960a0710000, 1187048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506428 newfstatat(AT_FDCWD, "/usr/local/sbin/sleep" <unfinished ...>
+506427 newfstatat(AT_FDCWD, "/usr/local/sbin/sleep" <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a0710000
+506428 <... newfstatat resumed>, 0xffffc0f83ab8, 0) = -1 ENOENT (No such file or directory)
+506427 <... newfstatat resumed>, 0xfffff48f5458, 0) = -1 ENOENT (No such file or directory)
+506429 munmap(0xf960a0705000, 45056 <unfinished ...>
+506428 newfstatat(AT_FDCWD, "/usr/local/bin/sleep" <unfinished ...>
+506427 newfstatat(AT_FDCWD, "/usr/local/bin/sleep" <unfinished ...>
+506429 <... munmap resumed>)            = 0
+506427 <... newfstatat resumed>, 0xfffff48f5458, 0) = -1 ENOENT (No such file or directory)
+506429 munmap(0xf960a0832000, 19688 <unfinished ...>
+506428 <... newfstatat resumed>, 0xffffc0f83ab8, 0) = -1 ENOENT (No such file or directory)
+506427 newfstatat(AT_FDCWD, "/usr/sbin/sleep" <unfinished ...>
+506429 <... munmap resumed>)            = 0
+506428 newfstatat(AT_FDCWD, "/usr/sbin/sleep" <unfinished ...>
+506429 mprotect(0xf960a081d000, 45056, PROT_NONE <unfinished ...>
+506428 <... newfstatat resumed>, 0xffffc0f83ab8, 0) = -1 ENOENT (No such file or directory)
+506427 <... newfstatat resumed>, 0xfffff48f5458, 0) = -1 ENOENT (No such file or directory)
+506429 <... mprotect resumed>)          = 0
+506428 newfstatat(AT_FDCWD, "/usr/bin/sleep" <unfinished ...>
+506429 mmap(0xf960a0828000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x118000 <unfinished ...>
+506427 newfstatat(AT_FDCWD, "/usr/bin/sleep" <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a0828000
+506428 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=10643488, ...}, 0) = 0
+506427 <... newfstatat resumed>, {st_mode=S_IFREG|0755, st_size=10643488, ...}, 0) = 0
+506429 mmap(0xf960a0831000, 3304, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506428 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1] <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a0831000
+506428 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506427 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1] <unfinished ...>
+506428 clone(child_stack=0xffffc0f83ad0, flags=CLONE_VM|CLONE_VFORK|SIGCHLD <unfinished ...>
+506427 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506429 close(3 <unfinished ...>
+506430 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506427 clone(child_stack=0xfffff48f5470, flags=CLONE_VM|CLONE_VFORK|SIGCHLD <unfinished ...>
+506430 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506429 <... close resumed>)             = 0
+506431 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506430 execve("/usr/bin/sleep", ["sleep", "1"], 0xb7504f892338 /* 63 vars */ <unfinished ...>
+506429 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506429 <... openat resumed>)            = 3
+506428 <... clone resumed>)             = 506430
+506429 read(3 <unfinished ...>
+506431 execve("/usr/bin/sleep", ["sleep", "1"], 0xc172f1883338 /* 63 vars */ <unfinished ...>
+506430 <... execve resumed>)            = 0
+506428 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506429 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506430 brk(NULL <unfinished ...>
+506429 fstat(3 <unfinished ...>
+506428 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506430 <... brk resumed>)               = 0xab3616ad9000
+506429 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=264608, ...}) = 0
+506427 <... clone resumed>)             = 506431
+506431 <... execve resumed>)            = 0
+506428 wait4(-1 <unfinished ...>
+506427 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506431 brk(NULL <unfinished ...>
+506430 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506429 mmap(NULL, 337200, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506427 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506431 <... brk resumed>)               = 0xbf70cebad000
+506431 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e273000
+506429 <... mmap resumed>)              = 0xf960a06bd000
+506427 wait4(-1 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d286000
+506430 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK <unfinished ...>
+506429 mmap(0xf960a06c0000, 271664, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506431 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK <unfinished ...>
+506430 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506429 <... mmap resumed>)              = 0xf960a06c0000
+506431 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506430 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 munmap(0xf960a06bd000, 12288 <unfinished ...>
+506431 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 <... openat resumed>)            = 3
+506429 <... munmap resumed>)            = 0
+506431 <... openat resumed>)            = 3
+506430 fstat(3 <unfinished ...>
+506429 munmap(0xf960a0703000, 50480 <unfinished ...>
+506431 fstat(3 <unfinished ...>
+506430 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506429 <... munmap resumed>)            = 0
+506431 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506430 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+506429 mprotect(0xf960a06f0000, 61440, PROT_NONE <unfinished ...>
+506431 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e22b000
+506429 <... mprotect resumed>)          = 0
+506431 <... mmap resumed>)              = 0xef352d23e000
+506430 close(3 <unfinished ...>
+506429 mmap(0xf960a06ff000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3f000 <unfinished ...>
+506431 close(3 <unfinished ...>
+506430 <... close resumed>)             = 0
+506429 <... mmap resumed>)              = 0xf960a06ff000
+506431 <... close resumed>)             = 0
+506430 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libsystemd.so.0", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 mmap(0xf960a0701000, 5424, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506431 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libsystemd.so.0", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 <... openat resumed>)            = 3
+506429 <... mmap resumed>)              = 0xf960a0701000
+506431 <... openat resumed>)            = 3
+506430 read(3 <unfinished ...>
+506429 close(3 <unfinished ...>
+506431 read(3 <unfinished ...>
+506430 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506429 <... close resumed>)             = 0
+506431 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506430 fstat(3 <unfinished ...>
+506429 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 fstat(3, {st_mode=S_IFREG|0644, st_size=1186224, ...}) = 0
+506430 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=1186224, ...}) = 0
+506429 <... openat resumed>)            = 3
+506431 mmap(NULL, 1252584, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506430 mmap(NULL, 1252584, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d10c000
+506430 <... mmap resumed>)              = 0xec810e0f9000
+506429 read(3 <unfinished ...>
+506431 mmap(0xef352d110000, 1187048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506430 mmap(0xec810e100000, 1187048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506429 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506431 <... mmap resumed>)              = 0xef352d110000
+506431 munmap(0xef352d10c000, 16384 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e100000
+506429 fstat(3 <unfinished ...>
+506431 <... munmap resumed>)            = 0
+506430 munmap(0xec810e0f9000, 28672 <unfinished ...>
+506429 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=133776, ...}) = 0
+506431 munmap(0xef352d232000, 48360 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506429 mmap(NULL, 263072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506431 <... munmap resumed>)            = 0
+506430 munmap(0xec810e222000, 36072 <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a067f000
+506431 mprotect(0xef352d21d000, 45056, PROT_NONE <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506429 mmap(0xf960a0680000, 197536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506431 <... mprotect resumed>)          = 0
+506430 mprotect(0xec810e20d000, 45056, PROT_NONE <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a0680000
+506431 mmap(0xef352d228000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x118000 <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506429 munmap(0xf960a067f000, 4096 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d228000
+506430 mmap(0xec810e218000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x118000 <unfinished ...>
+506429 <... munmap resumed>)            = 0
+506431 mmap(0xef352d231000, 3304, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e218000
+506430 mmap(0xec810e221000, 3304, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506429 munmap(0xf960a06b1000, 58272 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d231000
+506430 <... mmap resumed>)              = 0xec810e221000
+506429 <... munmap resumed>)            = 0
+506431 close(3 <unfinished ...>
+506430 close(3 <unfinished ...>
+506429 mprotect(0xf960a069f000, 65536, PROT_NONE) = 0
+506431 <... close resumed>)             = 0
+506430 <... close resumed>)             = 0
+506431 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 mmap(0xf960a06af000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000 <unfinished ...>
+506431 <... openat resumed>)            = 3
+506430 <... openat resumed>)            = 3
+506429 <... mmap resumed>)              = 0xf960a06af000
+506431 read(3 <unfinished ...>
+506430 read(3 <unfinished ...>
+506429 close(3 <unfinished ...>
+506431 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506430 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506431 fstat(3 <unfinished ...>
+506430 fstat(3 <unfinished ...>
+506431 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=264608, ...}) = 0
+506430 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=264608, ...}) = 0
+506429 <... close resumed>)             = 0
+506431 mmap(NULL, 337200, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506430 mmap(NULL, 337200, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506429 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d0bd000
+506431 mmap(0xef352d0c0000, 271664, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e0ad000
+506429 <... openat resumed>)            = 3
+506431 <... mmap resumed>)              = 0xef352d0c0000
+506430 mmap(0xec810e0b0000, 271664, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506431 munmap(0xef352d0bd000, 12288 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e0b0000
+506429 read(3 <unfinished ...>
+506431 <... munmap resumed>)            = 0
+506430 munmap(0xec810e0ad000, 12288 <unfinished ...>
+506429 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506431 munmap(0xef352d103000, 50480 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506429 fstat(3 <unfinished ...>
+506431 <... munmap resumed>)            = 0
+506431 mprotect(0xef352d0f0000, 61440, PROT_NONE <unfinished ...>
+506430 munmap(0xec810e0f3000, 50480 <unfinished ...>
+506429 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=723144, ...}) = 0
+506431 <... mprotect resumed>)          = 0
+506430 <... munmap resumed>)            = 0
+506429 mmap(NULL, 851992, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506431 mmap(0xef352d0ff000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3f000 <unfinished ...>
+506430 mprotect(0xec810e0e0000, 61440, PROT_NONE <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a05af000
+506431 <... mmap resumed>)              = 0xef352d0ff000
+506431 mmap(0xef352d101000, 5424, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506429 mmap(0xf960a05b0000, 786456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d101000
+506430 mmap(0xec810e0ef000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3f000 <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a05b0000
+506431 close(3 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e0ef000
+506431 <... close resumed>)             = 0
+506430 mmap(0xec810e0f1000, 5424, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506429 munmap(0xf960a05af000, 4096 <unfinished ...>
+506431 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e0f1000
+506429 <... munmap resumed>)            = 0
+506431 <... openat resumed>)            = 3
+506430 close(3 <unfinished ...>
+506429 munmap(0xf960a0671000, 57368 <unfinished ...>
+506431 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506430 <... close resumed>)             = 0
+506429 <... munmap resumed>)            = 0
+506431 fstat(3 <unfinished ...>
+506430 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 mprotect(0xf960a065f000, 65536, PROT_NONE <unfinished ...>
+506431 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=133776, ...}) = 0
+506430 <... openat resumed>)            = 3
+506429 <... mprotect resumed>)          = 0
+506431 mmap(NULL, 263072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506430 read(3 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d07f000
+506430 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506429 mmap(0xf960a066f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xaf000 <unfinished ...>
+506431 mmap(0xef352d080000, 197536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506430 fstat(3 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d080000
+506430 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=133776, ...}) = 0
+506429 <... mmap resumed>)              = 0xf960a066f000
+506431 munmap(0xef352d07f000, 4096 <unfinished ...>
+506430 mmap(NULL, 263072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506431 <... munmap resumed>)            = 0
+506429 close(3 <unfinished ...>
+506431 munmap(0xef352d0b1000, 58272 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e06f000
+506431 <... munmap resumed>)            = 0
+506430 mmap(0xec810e070000, 197536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506429 <... close resumed>)             = 0
+506431 mprotect(0xef352d09f000, 65536, PROT_NONE <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e070000
+506429 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 <... mprotect resumed>)          = 0
+506430 munmap(0xec810e06f000, 4096 <unfinished ...>
+506431 mmap(0xef352d0af000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506429 <... openat resumed>)            = 3
+506431 <... mmap resumed>)              = 0xef352d0af000
+506430 munmap(0xec810e0a1000, 58272 <unfinished ...>
+506431 close(3 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506429 read(3 <unfinished ...>
+506430 mprotect(0xec810e08f000, 65536, PROT_NONE <unfinished ...>
+506429 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506431 <... close resumed>)             = 0
+506430 <... mprotect resumed>)          = 0
+506431 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 mmap(0xec810e09f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000 <unfinished ...>
+506429 fstat(3 <unfinished ...>
+506431 <... openat resumed>)            = 3
+506430 <... mmap resumed>)              = 0xec810e09f000
+506429 <... fstat resumed>, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506431 read(3 <unfinished ...>
+506430 close(3 <unfinished ...>
+506429 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506431 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506429 <... mmap resumed>)              = 0xf960a03d2000
+506431 fstat(3 <unfinished ...>
+506430 <... close resumed>)             = 0
+506429 mmap(0xf960a03e0000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506431 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=723144, ...}) = 0
+506430 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 mmap(NULL, 851992, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506430 <... openat resumed>)            = 3
+506429 <... mmap resumed>)              = 0xf960a03e0000
+506431 <... mmap resumed>)              = 0xef352cfaf000
+506430 read(3 <unfinished ...>
+506431 mmap(0xef352cfb0000, 786456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506430 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506429 munmap(0xf960a03d2000, 57344 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352cfb0000
+506430 fstat(3 <unfinished ...>
+506429 <... munmap resumed>)            = 0
+506431 munmap(0xef352cfaf000, 4096 <unfinished ...>
+506430 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=723144, ...}) = 0
+506431 <... munmap resumed>)            = 0
+506430 mmap(NULL, 851992, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506429 munmap(0xf960a05ae000, 7744 <unfinished ...>
+506431 munmap(0xef352d071000, 57368 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810df9f000
+506429 <... munmap resumed>)            = 0
+506431 <... munmap resumed>)            = 0
+506429 mprotect(0xf960a0589000, 81920, PROT_NONE <unfinished ...>
+506431 mprotect(0xef352d05f000, 65536, PROT_NONE <unfinished ...>
+506430 mmap(0xec810dfa0000, 786456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506429 <... mprotect resumed>)          = 0
+506431 <... mprotect resumed>)          = 0
+506430 <... mmap resumed>)              = 0xec810dfa0000
+506431 mmap(0xef352d06f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xaf000 <unfinished ...>
+506430 munmap(0xec810df9f000, 4096 <unfinished ...>
+506429 mmap(0xf960a059d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d06f000
+506430 <... munmap resumed>)            = 0
+506429 <... mmap resumed>)              = 0xf960a059d000
+506431 close(3 <unfinished ...>
+506430 munmap(0xec810e061000, 57368 <unfinished ...>
+506429 mmap(0xf960a05a2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506431 <... close resumed>)             = 0
+506430 <... munmap resumed>)            = 0
+506429 <... mmap resumed>)              = 0xf960a05a2000
+506431 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 mprotect(0xec810e04f000, 65536, PROT_NONE <unfinished ...>
+506431 <... openat resumed>)            = 3
+506430 <... mprotect resumed>)          = 0
+506429 close(3 <unfinished ...>
+506431 read(3 <unfinished ...>
+506430 mmap(0xec810e05f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xaf000 <unfinished ...>
+506431 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506430 <... mmap resumed>)              = 0xec810e05f000
+506429 <... close resumed>)             = 0
+506431 fstat(3 <unfinished ...>
+506430 close(3 <unfinished ...>
+506431 <... fstat resumed>, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506429 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506430 <... close resumed>)             = 0
+506431 <... mmap resumed>)              = 0xef352cdd2000
+506430 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 <... openat resumed>)            = 3
+506431 mmap(0xef352cde0000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506430 <... openat resumed>)            = 3
+506431 <... mmap resumed>)              = 0xef352cde0000
+506430 read(3 <unfinished ...>
+506429 read(3 <unfinished ...>
+506431 munmap(0xef352cdd2000, 57344 <unfinished ...>
+506430 <... read resumed>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506429 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506431 <... munmap resumed>)            = 0
+506430 fstat(3 <unfinished ...>
+506429 fstat(3 <unfinished ...>
+506431 munmap(0xef352cfae000, 7744 <unfinished ...>
+506430 <... fstat resumed>, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506429 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=658040, ...}) = 0
+506431 <... munmap resumed>)            = 0
+506430 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506429 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506431 mprotect(0xef352cf89000, 81920, PROT_NONE <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810ddc2000
+506429 <... mmap resumed>)              = 0xf960a087d000
+506431 <... mprotect resumed>)          = 0
+506430 mmap(0xec810ddd0000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506431 mmap(0xef352cf9d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810ddd0000
+506429 mmap(NULL, 786968, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352cf9d000
+506430 munmap(0xec810ddc2000, 57344 <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a031f000
+506431 mmap(0xef352cfa2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506429 mmap(0xf960a0320000, 721432, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352cfa2000
+506430 munmap(0xec810df9e000, 7744 <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a0320000
+506431 close(3 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506431 <... close resumed>)             = 0
+506430 mprotect(0xec810df79000, 81920, PROT_NONE <unfinished ...>
+506429 munmap(0xf960a031f000, 4096 <unfinished ...>
+506431 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506429 <... munmap resumed>)            = 0
+506431 <... openat resumed>)            = 3
+506430 mmap(0xec810df8d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000 <unfinished ...>
+506429 munmap(0xf960a03d1000, 57880 <unfinished ...>
+506431 read(3 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810df8d000
+506429 <... munmap resumed>)            = 0
+506431 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506430 mmap(0xec810df92000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506429 mprotect(0xf960a03b7000, 98304, PROT_NONE <unfinished ...>
+506431 fstat(3, {st_mode=S_IFREG|0644, st_size=658040, ...}) = 0
+506430 <... mmap resumed>)              = 0xec810df92000
+506429 <... mprotect resumed>)          = 0
+506431 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xef352d284000
+506430 close(3 <unfinished ...>
+506429 mmap(0xf960a03cf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9f000 <unfinished ...>
+506431 mmap(NULL, 786968, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xef352cd1f000
+506430 <... close resumed>)             = 0
+506429 <... mmap resumed>)              = 0xf960a03cf000
+506431 mmap(0xef352cd20000, 721432, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506430 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 close(3 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352cd20000
+506431 munmap(0xef352cd1f000, 4096 <unfinished ...>
+506430 <... openat resumed>)            = 3
+506431 <... munmap resumed>)            = 0
+506430 read(3 <unfinished ...>
+506429 <... close resumed>)             = 0
+506431 munmap(0xef352cdd1000, 57880 <unfinished ...>
+506430 <... read resumed>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506429 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506431 <... munmap resumed>)            = 0
+506430 fstat(3 <unfinished ...>
+506431 mprotect(0xef352cdb7000, 98304, PROT_NONE <unfinished ...>
+506430 <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=658040, ...}) = 0
+506431 <... mprotect resumed>)          = 0
+506430 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506429 <... mmap resumed>)              = 0xf960a087a000
+506430 <... mmap resumed>)              = 0xec810e271000
+506431 mmap(0xef352cdcf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9f000 <unfinished ...>
+506429 set_tid_address(0xf960a087a448 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352cdcf000
+506430 mmap(NULL, 786968, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+506429 <... set_tid_address resumed>)   = 506429
+506431 close(3 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810dd0f000
+506429 set_robust_list(0xf960a087a100, 24) = 0
+506431 <... close resumed>)             = 0
+506430 mmap(0xec810dd10000, 721432, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0 <unfinished ...>
+506429 rseq(0xf960a087acc0, 0x21, 0, 0xd428bc00 <unfinished ...>
+506431 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810dd10000
+506429 <... rseq resumed>)              = 0
+506431 <... mmap resumed>)              = 0xef352d281000
+506430 munmap(0xec810dd0f000, 4096 <unfinished ...>
+506429 mprotect(0xf960a059d000, 12288, PROT_READ <unfinished ...>
+506431 set_tid_address(0xef352d281448 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506430 munmap(0xec810ddc1000, 57880 <unfinished ...>
+506431 <... set_tid_address resumed>)   = 506431
+506430 <... munmap resumed>)            = 0
+506431 set_robust_list(0xef352d281100, 24 <unfinished ...>
+506430 mprotect(0xec810dda7000, 98304, PROT_NONE <unfinished ...>
+506431 <... set_robust_list resumed>)   = 0
+506431 rseq(0xef352d281cc0, 0x21, 0, 0xd428bc00 <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506431 <... rseq resumed>)              = 0
+506430 mmap(0xec810ddbf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9f000 <unfinished ...>
+506431 mprotect(0xef352cf9d000, 12288, PROT_READ <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810ddbf000
+506429 <... mprotect resumed>)          = 0
+506430 close(3 <unfinished ...>
+506429 mprotect(0xf960a03cf000, 4096, PROT_READ) = 0
+506431 <... mprotect resumed>)          = 0
+506430 <... close resumed>)             = 0
+506429 mprotect(0xf960a066f000, 4096, PROT_READ <unfinished ...>
+506430 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506431 mprotect(0xef352cdcf000, 4096, PROT_READ) = 0
+506429 <... mprotect resumed>)          = 0
+506431 mprotect(0xef352d06f000, 4096, PROT_READ <unfinished ...>
+506430 <... mmap resumed>)              = 0xec810e26e000
+506429 mprotect(0xf960a06af000, 4096, PROT_READ <unfinished ...>
+506431 <... mprotect resumed>)          = 0
+506430 set_tid_address(0xec810e26e448 <unfinished ...>
+506429 <... mprotect resumed>)          = 0
+506431 mprotect(0xef352d0af000, 4096, PROT_READ) = 0
+506430 <... set_tid_address resumed>)   = 506430
+506429 mprotect(0xf960a06ff000, 4096, PROT_READ <unfinished ...>
+506431 mprotect(0xef352d0ff000, 4096, PROT_READ <unfinished ...>
+506430 set_robust_list(0xec810e26e100, 24) = 0
+506430 rseq(0xec810e26ecc0, 0x21, 0, 0xd428bc00) = 0
+506430 mprotect(0xec810df8d000, 12288, PROT_READ <unfinished ...>
+506431 <... mprotect resumed>)          = 0
+506429 <... mprotect resumed>)          = 0
+506431 mprotect(0xef352d228000, 32768, PROT_READ <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506429 mprotect(0xf960a0828000, 32768, PROT_READ <unfinished ...>
+506430 mprotect(0xec810ddbf000, 4096, PROT_READ) = 0
+506430 mprotect(0xec810e05f000, 4096, PROT_READ) = 0
+506430 mprotect(0xec810e09f000, 4096, PROT_READ) = 0
+506429 <... mprotect resumed>)          = 0
+506431 <... mprotect resumed>)          = 0
+506430 mprotect(0xec810e0ef000, 4096, PROT_READ <unfinished ...>
+506429 mprotect(0xb1614d71f000, 1380352, PROT_READ <unfinished ...>
+506431 mprotect(0xbf709f47f000, 1380352, PROT_READ <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506430 mprotect(0xec810e218000, 32768, PROT_READ) = 0
+506430 mprotect(0xab35f2b6f000, 1380352, PROT_READ <unfinished ...>
+506431 <... mprotect resumed>)          = 0
+506431 mprotect(0xef352d28e000, 8192, PROT_READ) = 0
+506431 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506431 getrandom("\x66\xc1\xc5\xbd\x40\x19\x7d\xfa", 8, GRND_NONBLOCK) = 8
+506431 munmap(0xef352d23e000, 73291)    = 0
+506431 statfs("/sys/fs/selinux" <unfinished ...>
+506429 <... mprotect resumed>)          = 0
+506431 <... statfs resumed>, 0xffffd6ec2be0) = -1 ENOENT (No such file or directory)
+506429 mprotect(0xf960a0887000, 8192, PROT_READ <unfinished ...>
+506431 statfs("/selinux", 0xffffd6ec2be0) = -1 ENOENT (No such file or directory)
+506429 <... mprotect resumed>)          = 0
+506431 brk(NULL <unfinished ...>
+506429 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506431 <... brk resumed>)               = 0xbf70cebad000
+506431 brk(0xbf70cec00000 <unfinished ...>
+506429 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506431 <... brk resumed>)               = 0xbf70cec00000
+506429 getrandom( <unfinished ...>
+506431 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 <... getrandom resumed>"\x0f\xb8\xc4\xfe\xfd\x50\x25\x82", 8, GRND_NONBLOCK) = 8
+506429 munmap(0xf960a0837000, 73291 <unfinished ...>
+506431 <... openat resumed>)            = 3
+506429 <... munmap resumed>)            = 0
+506429 statfs("/sys/fs/selinux" <unfinished ...>
+506431 fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506431 read(3 <unfinished ...>
+506429 <... statfs resumed>, 0xffffe3fe2f20) = -1 ENOENT (No such file or directory)
+506431 <... read resumed>, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tpr"..., 1024) = 384
+506429 statfs("/selinux", 0xffffe3fe2f20) = -1 ENOENT (No such file or directory)
+506429 brk(NULL <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506429 <... brk resumed>)               = 0xb16184f32000
+506431 read(3 <unfinished ...>
+506429 brk(0xb16185000000)              = 0xb16185000000
+506431 <... read resumed>, "", 1024)    = 0
+506431 close(3 <unfinished ...>
+506429 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 <... close resumed>)             = 0
+506430 mprotect(0xec810e27b000, 8192, PROT_READ <unfinished ...>
+506431 faccessat(AT_FDCWD, "/etc/selinux/config", F_OK <unfinished ...>
+506429 <... openat resumed>)            = 3
+506431 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506430 <... mprotect resumed>)          = 0
+506429 fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506431 fcntl(0, F_GETFD <unfinished ...>
+506429 read(3 <unfinished ...>
+506430 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506429 <... read resumed>, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tpr"..., 1024) = 384
+506429 read(3 <unfinished ...>
+506430 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506430 getrandom( <unfinished ...>
+506429 <... read resumed>, "", 1024)    = 0
+506430 <... getrandom resumed>"\x2f\xba\xb2\x75\xe8\xc2\x55\x86", 8, GRND_NONBLOCK) = 8
+506429 close(3 <unfinished ...>
+506431 <... fcntl resumed>)             = 0
+506430 munmap(0xec810e22b000, 73291 <unfinished ...>
+506429 <... close resumed>)             = 0
+506431 fcntl(1, F_GETFD <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506431 <... fcntl resumed>)             = 0
+506429 faccessat(AT_FDCWD, "/etc/selinux/config", F_OK <unfinished ...>
+506431 fcntl(2, F_GETFD <unfinished ...>
+506429 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506431 <... fcntl resumed>)             = 0
+506429 fcntl(0, F_GETFD <unfinished ...>
+506430 statfs("/sys/fs/selinux" <unfinished ...>
+506429 <... fcntl resumed>)             = 0
+506430 <... statfs resumed>, 0xffffeca931e0) = -1 ENOENT (No such file or directory)
+506429 fcntl(1, F_GETFD <unfinished ...>
+506431 rt_sigaction(SIGPIPE, NULL <unfinished ...>
+506430 statfs("/selinux" <unfinished ...>
+506429 <... fcntl resumed>)             = 0
+506431 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506430 <... statfs resumed>, 0xffffeca931e0) = -1 ENOENT (No such file or directory)
+506429 fcntl(2, F_GETFD <unfinished ...>
+506431 ppoll([{fd=0, events=0}, {fd=1, events=0}, {fd=2, events=0}], 3, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+506430 brk(NULL <unfinished ...>
+506429 <... fcntl resumed>)             = 0
+506431 <... ppoll resumed>)             = 0 (Timeout)
+506430 <... brk resumed>)               = 0xab3616ad9000
+506429 rt_sigaction(SIGPIPE, NULL <unfinished ...>
+506431 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART} <unfinished ...>
+506430 brk(0xab3616c00000 <unfinished ...>
+506429 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506431 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506430 <... brk resumed>)               = 0xab3616c00000
+506429 ppoll([{fd=0, events=0}, {fd=1, events=0}, {fd=2, events=0}], 3, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+506431 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 <... ppoll resumed>)             = 0 (Timeout)
+506431 <... openat resumed>)            = 3
+506430 <... openat resumed>)            = 3
+506429 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART} <unfinished ...>
+506431 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506430 fstat(3 <unfinished ...>
+506429 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506431 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506430 <... fstat resumed>, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506429 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 fstat(3 <unfinished ...>
+506430 read(3 <unfinished ...>
+506429 <... openat resumed>)            = 3
+506431 <... fstat resumed>, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506430 <... read resumed>, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tpr"..., 1024) = 384
+506429 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506431 read(3 <unfinished ...>
+506430 read(3 <unfinished ...>
+506429 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506431 <... read resumed>, "bf709eba0000-bf709f46c000 r-xp 0"..., 1024) = 1024
+506430 <... read resumed>, "", 1024)    = 0
+506431 read(3 <unfinished ...>
+506430 close(3 <unfinished ...>
+506429 fstat(3 <unfinished ...>
+506430 <... close resumed>)             = 0
+506429 <... fstat resumed>, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506431 <... read resumed>, "64-linux-gnu/libc.so.6\nef352cf89"..., 1024) = 1024
+506430 faccessat(AT_FDCWD, "/etc/selinux/config", F_OK <unfinished ...>
+506429 read(3 <unfinished ...>
+506431 read(3 <unfinished ...>
+506430 <... faccessat resumed>)         = -1 ENOENT (No such file or directory)
+506429 <... read resumed>, "b1614ce40000-b1614d70c000 r-xp 0"..., 1024) = 1024
+506431 <... read resumed>, "     /usr/lib/aarch64-linux-gnu/"..., 1024) = 1024
+506430 fcntl(0, F_GETFD <unfinished ...>
+506429 read(3 <unfinished ...>
+506431 read(3 <unfinished ...>
+506430 <... fcntl resumed>)             = 0
+506429 <... read resumed>, "64-linux-gnu/libc.so.6\nf960a0589"..., 1024) = 1024
+506431 <... read resumed>, "42.0\nef352d228000-ef352d230000 r"..., 1024) = 1001
+506430 fcntl(1, F_GETFD <unfinished ...>
+506429 read(3 <unfinished ...>
+506431 close(3 <unfinished ...>
+506430 <... fcntl resumed>)             = 0
+506429 <... read resumed>, "     /usr/lib/aarch64-linux-gnu/"..., 1024) = 1024
+506431 <... close resumed>)             = 0
+506430 fcntl(2, F_GETFD <unfinished ...>
+506429 read(3 <unfinished ...>
+506431 sched_getaffinity(506431, 32 <unfinished ...>
+506430 <... fcntl resumed>)             = 0
+506429 <... read resumed>, "42.0\nf960a0828000-f960a0830000 r"..., 1024) = 1001
+506431 <... sched_getaffinity resumed>, [0 1 2 3]) = 8
+506430 rt_sigaction(SIGPIPE, NULL <unfinished ...>
+506429 close(3 <unfinished ...>
+506431 rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506430 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506431 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+506429 <... close resumed>)             = 0
+506431 mmap(NULL, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+506430 ppoll([{fd=0, events=0}, {fd=1, events=0}, {fd=2, events=0}], 3, {tv_sec=0, tv_nsec=0}, NULL, 0 <unfinished ...>
+506429 sched_getaffinity(506429, 32 <unfinished ...>
+506431 <... mmap resumed>)              = 0xef352d27c000
+506430 <... ppoll resumed>)             = 0 (Timeout)
+506429 <... sched_getaffinity resumed>, [0 1 2 3]) = 8
+506431 mprotect(0xef352d27c000, 4096, PROT_NONE <unfinished ...>
+506430 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART} <unfinished ...>
+506429 rt_sigaction(SIGSEGV, NULL <unfinished ...>
+506431 <... mprotect resumed>)          = 0
+506430 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506429 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506431 sigaltstack({ss_sp=0xef352d27d000, ss_flags=0, ss_size=16384} <unfinished ...>
+506430 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 sigaltstack(NULL <unfinished ...>
+506431 <... sigaltstack resumed>, NULL) = 0
+506430 <... openat resumed>)            = 3
+506429 <... sigaltstack resumed>, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+506431 gettid( <unfinished ...>
+506430 prlimit64(0, RLIMIT_STACK, NULL <unfinished ...>
+506429 mmap(NULL, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+506431 <... gettid resumed>)            = 506431
+506430 <... prlimit64 resumed>, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506429 <... mmap resumed>)              = 0xf960a0875000
+506431 rt_sigaction(SIGSEGV, {sa_handler=0xbf709ee24600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO} <unfinished ...>
+506430 fstat(3 <unfinished ...>
+506429 mprotect(0xf960a0875000, 4096, PROT_NONE <unfinished ...>
+506431 <... rt_sigaction resumed>, NULL, 8) = 0
+506430 <... fstat resumed>, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506429 <... mprotect resumed>)          = 0
+506431 rt_sigaction(SIGBUS, NULL <unfinished ...>
+506430 read(3 <unfinished ...>
+506429 sigaltstack({ss_sp=0xf960a0876000, ss_flags=0, ss_size=16384} <unfinished ...>
+506431 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506430 <... read resumed>, "ab35f2290000-ab35f2b5c000 r-xp 0"..., 1024) = 1024
+506429 <... sigaltstack resumed>, NULL) = 0
+506431 rt_sigaction(SIGBUS, {sa_handler=0xbf709ee24600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO} <unfinished ...>
+506430 read(3 <unfinished ...>
+506429 gettid( <unfinished ...>
+506431 <... rt_sigaction resumed>, NULL, 8) = 0
+506430 <... read resumed>, "64-linux-gnu/libc.so.6\nec810df79"..., 1024) = 1024
+506429 <... gettid resumed>)            = 506429
+506431 readlinkat(AT_FDCWD, "/proc/self/exe" <unfinished ...>
+506430 read(3 <unfinished ...>
+506429 rt_sigaction(SIGSEGV, {sa_handler=0xb1614d0c4600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO} <unfinished ...>
+506431 <... readlinkat resumed>, "/usr/lib/cargo/bin/coreutils/sle"..., 256) = 34
+506430 <... read resumed>, "     /usr/lib/aarch64-linux-gnu/"..., 1024) = 1024
+506429 <... rt_sigaction resumed>, NULL, 8) = 0
+506431 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 read(3 <unfinished ...>
+506429 rt_sigaction(SIGBUS, NULL <unfinished ...>
+506431 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506430 <... read resumed>, "42.0\nec810e218000-ec810e220000 r"..., 1024) = 1001
+506429 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506431 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 close(3 <unfinished ...>
+506429 rt_sigaction(SIGBUS, {sa_handler=0xb1614d0c4600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO} <unfinished ...>
+506431 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506429 <... rt_sigaction resumed>, NULL, 8) = 0
+506429 readlinkat(AT_FDCWD, "/proc/self/exe", "/usr/lib/cargo/bin/coreutils/sle"..., 256) = 34
+506430 <... close resumed>)             = 0
+506430 sched_getaffinity(506430, 32 <unfinished ...>
+506429 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 <... sched_getaffinity resumed>, [0 1 2 3]) = 8
+506430 rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506430 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+506430 mmap(NULL, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xec810e269000
+506429 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506430 mprotect(0xec810e269000, 4096, PROT_NONE <unfinished ...>
+506431 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/en-US.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 <... mprotect resumed>)          = 0
+506429 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 sigaltstack({ss_sp=0xec810e26a000, ss_flags=0, ss_size=16384}, NULL) = 0
+506429 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506430 gettid( <unfinished ...>
+506431 <... openat resumed>)            = 3
+506430 <... gettid resumed>)            = 506430
+506429 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/en-US.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 rt_sigaction(SIGSEGV, {sa_handler=0xab35f2514600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO} <unfinished ...>
+506431 statx(3, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=4113, ...}) = 0
+506429 <... openat resumed>)            = 3
+506430 <... rt_sigaction resumed>, NULL, 8) = 0
+506430 rt_sigaction(SIGBUS, NULL <unfinished ...>
+506431 read(3 <unfinished ...>
+506430 <... rt_sigaction resumed>, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506429 statx(3, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL <unfinished ...>
+506431 <... read resumed>, "# Common strings shared across a"..., 4113) = 4113
+506430 rt_sigaction(SIGBUS, {sa_handler=0xab35f2514600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO} <unfinished ...>
+506429 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=4113, ...}) = 0
+506431 read(3 <unfinished ...>
+506430 <... rt_sigaction resumed>, NULL, 8) = 0
+506429 read(3 <unfinished ...>
+506431 <... read resumed>, "", 32)      = 0
+506430 readlinkat(AT_FDCWD, "/proc/self/exe" <unfinished ...>
+506429 <... read resumed>, "# Common strings shared across a"..., 4113) = 4113
+506431 close(3 <unfinished ...>
+506430 <... readlinkat resumed>, "/usr/lib/cargo/bin/coreutils/sle"..., 256) = 34
+506429 read(3 <unfinished ...>
+506431 <... close resumed>)             = 0
+506430 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506429 <... read resumed>, "", 32)      = 0
+506431 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506429 close(3 <unfinished ...>
+506430 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506429 <... close resumed>)             = 0
+506430 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506429 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/en-US.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506430 <... openat resumed>)            = 3
+506429 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/en-US.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 statx(3, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL <unfinished ...>
+506429 <... openat resumed>)            = -1 ENOENT (No such file or directory)
+506430 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=4113, ...}) = 0
+506429 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 read(3, "# Common strings shared across a"..., 4113) = 4113
+506430 read(3 <unfinished ...>
+506431 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506430 <... read resumed>, "", 32)      = 0
+506431 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/en-US.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 close(3 <unfinished ...>
+506431 <... openat resumed>)            = -1 ENOENT (No such file or directory)
+506430 <... close resumed>)             = 0
+506431 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506430 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506429 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506430 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506430 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/en-US.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506429 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/ru-RU.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506430 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506429 <... openat resumed>)            = -1 ENOENT (No such file or directory)
+506431 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506431 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/ru-RU.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506429 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506431 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506429 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506431 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506429 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/ru-RU.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506431 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/ru-RU.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 <... openat resumed>)            = -1 ENOENT (No such file or directory)
+506431 <... openat resumed>)            = -1 ENOENT (No such file or directory)
+506429 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART} <unfinished ...>
+506431 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART} <unfinished ...>
+506430 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506429 <... rt_sigaction resumed>, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0
+506431 <... rt_sigaction resumed>, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0
+506430 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/ru-RU.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506431 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506430 <... openat resumed>)            = -1 ENOENT (No such file or directory)
+506429 <... rt_sigaction resumed>, {sa_handler=0xb1614d0c4600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506431 <... rt_sigaction resumed>, {sa_handler=0xbf709ee24600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506430 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL <unfinished ...>
+506429 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506431 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0} <unfinished ...>
+506430 <... statx resumed>, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506429 <... rt_sigaction resumed>, {sa_handler=0xb1614d0c4600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506431 <... rt_sigaction resumed>, {sa_handler=0xbf709ee24600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506430 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/ru-RU.ftl", O_RDONLY|O_CLOEXEC <unfinished ...>
+506429 ioctl(1, TCGETS2 <unfinished ...>
+506431 ioctl(1, TCGETS2 <unfinished ...>
+506430 <... openat resumed>)            = -1 ENOENT (No such file or directory)
+506429 <... ioctl resumed>, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+506431 <... ioctl resumed>, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+506430 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART} <unfinished ...>
+506431 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+506430 <... rt_sigaction resumed>, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0
+506429 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+506430 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xab35f2514600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506430 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xab35f2514600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506430 ioctl(1, TCGETS2, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+506430 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+506425 <... clock_nanosleep resumed>, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000} <unfinished ...>
+506431 <... clock_nanosleep resumed>, 0xffffd6ec2488) = 0
+506429 <... clock_nanosleep resumed>, 0xffffe3fe27c8) = 0
+506430 <... clock_nanosleep resumed>, 0xffffeca92a88) = 0
+506431 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=16384} <unfinished ...>
+506430 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=16384} <unfinished ...>
+506429 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=16384} <unfinished ...>
+506430 <... sigaltstack resumed>, NULL) = 0
+506431 <... sigaltstack resumed>, NULL) = 0
+506430 munmap(0xec810e269000, 20480 <unfinished ...>
+506431 munmap(0xef352d27c000, 20480 <unfinished ...>
+506430 <... munmap resumed>)            = 0
+506429 <... sigaltstack resumed>, NULL) = 0
+506431 <... munmap resumed>)            = 0
+506429 munmap(0xf960a0875000, 20480 <unfinished ...>
+506431 exit_group(0 <unfinished ...>
+506430 exit_group(0 <unfinished ...>
+506429 <... munmap resumed>)            = 0
+506431 <... exit_group resumed>)        = ?
+506430 <... exit_group resumed>)        = ?
+506429 exit_group(0)                    = ?
+506431 +++ exited with 0 +++
+506427 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 506431
+506427 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506431, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506427 rt_sigreturn({mask=[]})          = 506431
+506427 wait4(-1 <unfinished ...>
+506430 +++ exited with 0 +++
+506429 +++ exited with 0 +++
+506428 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 506430
+506427 <... wait4 resumed>, 0xfffff48f5394, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506428 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506430, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506426 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 506429
+506428 rt_sigreturn({mask=[]})          = 506430
+506427 write(1, "job 2: done\n", 12 <unfinished ...>
+506426 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506429, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506428 wait4(-1 <unfinished ...>
+506427 <... write resumed>)             = 12
+506428 <... wait4 resumed>, 0xffffc0f839f4, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506426 rt_sigreturn({mask=[]} <unfinished ...>
+506428 write(1, "job 3: done\n", 12 <unfinished ...>
+506427 exit_group(0 <unfinished ...>
+506426 <... rt_sigreturn resumed>)      = 506429
+506428 <... write resumed>)             = 12
+506427 <... exit_group resumed>)        = ?
+506428 exit_group(0 <unfinished ...>
+506427 +++ exited with 0 +++
+506426 wait4(-1 <unfinished ...>
+506425 <... clock_nanosleep resumed>, {tv_sec=0, tv_nsec=9699759}) = ? ERESTART_RESTARTBLOCK (Interrupted by signal)
+506428 <... exit_group resumed>)        = ?
+506425 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506427, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506428 +++ exited with 0 +++
+506426 <... wait4 resumed>, 0xffffe03cd254, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506425 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506428, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506426 write(1, "job 1: done\n", 12 <unfinished ...>
+506425 restart_syscall(<... resuming interrupted clock_nanosleep ...> <unfinished ...>
+506426 <... write resumed>)             = 12
+506426 exit_group(0)                    = ?
+506426 +++ exited with 0 +++
+506425 <... restart_syscall resumed>)   = ? ERESTART_RESTARTBLOCK (Interrupted by signal)
+506425 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506426, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506425 restart_syscall(<... resuming interrupted clock_nanosleep ...>) = 0
+506425 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 506426
+506425 write(1, "[scheduler] DONE job=1 time_ms=1"..., 36) = 36
+506425 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 506427
+506425 write(1, "[scheduler] DONE job=2 time_ms=1"..., 36) = 36
+506425 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 506428
+506425 write(1, "[scheduler] DONE job=3 time_ms=1"..., 36) = 36
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506425 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+506425 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xfbb74a1a00f0) = 506450
+506450 set_robust_list(0xfbb74a1a0100, 24 <unfinished ...>
+506425 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506450 <... set_robust_list resumed>)   = 0
+506425 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506450 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506425 setpgid(506450, 506450 <unfinished ...>
+506450 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506425 <... setpgid resumed>)           = 0
+506450 setpgid(0, 0 <unfinished ...>
+506425 write(1, "[scheduler] START job=4 pid=5064"..., 35 <unfinished ...>
+506450 <... setpgid resumed>)           = 0
+506425 <... write resumed>)             = 35
+506450 execve("/bin/sh", ["sh", "-c", "echo 'job 4: holds mutex_1'; sle"...], 0xfffffc617000 /* 63 vars */ <unfinished ...>
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000} <unfinished ...>
+506450 <... execve resumed>)            = 0
+506450 brk(NULL)                        = 0xb6dd10b30000
+506450 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe0f1cd64d000
+506450 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+506450 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+506450 fstat(3, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506450 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xe0f1cd605000
+506450 close(3)                         = 0
+506450 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+506450 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506450 fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506450 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe0f1cd427000
+506450 mmap(0xe0f1cd430000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe0f1cd430000
+506450 munmap(0xe0f1cd427000, 36864)    = 0
+506450 munmap(0xe0f1cd5fe000, 28224)    = 0
+506450 mprotect(0xe0f1cd5d9000, 81920, PROT_NONE) = 0
+506450 mmap(0xe0f1cd5ed000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000) = 0xe0f1cd5ed000
+506450 mmap(0xe0f1cd5f2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe0f1cd5f2000
+506450 close(3)                         = 0
+506450 set_tid_address(0xe0f1cd64e3c8)  = 506450
+506450 set_robust_list(0xe0f1cd64e080, 24) = 0
+506450 rseq(0xe0f1cd64e780, 0x21, 0, 0xd428bc00) = 0
+506450 mprotect(0xe0f1cd5ed000, 12288, PROT_READ) = 0
+506450 mprotect(0xb6dce692e000, 8192, PROT_READ) = 0
+506450 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe0f1cd64b000
+506450 mprotect(0xe0f1cd655000, 8192, PROT_READ) = 0
+506450 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506450 getrandom("\x40\xdf\x91\x10\x03\x09\xaf\xf2", 8, GRND_NONBLOCK) = 8
+506450 munmap(0xe0f1cd605000, 73291)    = 0
+506450 getuid()                         = 1000
+506450 getgid()                         = 1000
+506450 getpid()                         = 506450
+506450 rt_sigaction(SIGCHLD, {sa_handler=0xb6dce6913ca0, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506450 geteuid()                        = 1000
+506450 brk(NULL)                        = 0xb6dd10b30000
+506450 brk(0xb6dd10c00000)              = 0xb6dd10c00000
+506450 getppid()                        = 506425
+506450 newfstatat(AT_FDCWD, "/home/constantine/Documents/CursProekt", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506450 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506450 geteuid()                        = 1000
+506450 getegid()                        = 1000
+506450 rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506450 rt_sigaction(SIGINT, {sa_handler=0xb6dce6913ca0, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506450 rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506450 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506450 rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506450 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506450 write(1, "job 4: holds mutex_1\n", 21) = 21
+506450 newfstatat(AT_FDCWD, "/usr/local/sbin/sleep", 0xfffff5cd38f8, 0) = -1 ENOENT (No such file or directory)
+506450 newfstatat(AT_FDCWD, "/usr/local/bin/sleep", 0xfffff5cd38f8, 0) = -1 ENOENT (No such file or directory)
+506450 newfstatat(AT_FDCWD, "/usr/sbin/sleep", 0xfffff5cd38f8, 0) = -1 ENOENT (No such file or directory)
+506450 newfstatat(AT_FDCWD, "/usr/bin/sleep", {st_mode=S_IFREG|0755, st_size=10643488, ...}, 0) = 0
+506450 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1], NULL, 8) = 0
+506450 clone(child_stack=0xfffff5cd3910, flags=CLONE_VM|CLONE_VFORK|SIGCHLD <unfinished ...>
+506451 rt_sigprocmask(SIG_SETMASK, [], ~[KILL STOP RTMIN RT_1], 8) = 0
+506451 execve("/usr/bin/sleep", ["sleep", "2"], 0xb6dd10b33338 /* 63 vars */ <unfinished ...>
+506450 <... clone resumed>)             = 506451
+506451 <... execve resumed>)            = 0
+506450 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506451 brk(NULL <unfinished ...>
+506450 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506451 <... brk resumed>)               = 0xba14b15dc000
+506450 wait4(-1 <unfinished ...>
+506451 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe2114738e000
+506451 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+506451 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+506451 fstat(3, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506451 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xe21147346000
+506451 close(3)                         = 0
+506451 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libsystemd.so.0", O_RDONLY|O_CLOEXEC) = 3
+506451 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506451 fstat(3, {st_mode=S_IFREG|0644, st_size=1186224, ...}) = 0
+506451 mmap(NULL, 1252584, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe21147214000
+506451 mmap(0xe21147220000, 1187048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe21147220000
+506451 munmap(0xe21147214000, 49152)    = 0
+506451 munmap(0xe21147342000, 15592)    = 0
+506451 mprotect(0xe2114732d000, 45056, PROT_NONE) = 0
+506451 mmap(0xe21147338000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x118000) = 0xe21147338000
+506451 mmap(0xe21147341000, 3304, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe21147341000
+506451 close(3)                         = 0
+506451 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3
+506451 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506451 fstat(3, {st_mode=S_IFREG|0644, st_size=264608, ...}) = 0
+506451 mmap(NULL, 337200, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe211471cd000
+506451 mmap(0xe211471d0000, 271664, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe211471d0000
+506451 munmap(0xe211471cd000, 12288)    = 0
+506451 munmap(0xe21147213000, 50480)    = 0
+506451 mprotect(0xe21147200000, 61440, PROT_NONE) = 0
+506451 mmap(0xe2114720f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3f000) = 0xe2114720f000
+506451 mmap(0xe21147211000, 5424, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe21147211000
+506451 close(3)                         = 0
+506451 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+506451 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506451 fstat(3, {st_mode=S_IFREG|0644, st_size=133776, ...}) = 0
+506451 mmap(NULL, 263072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe2114718f000
+506451 mmap(0xe21147190000, 197536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe21147190000
+506451 munmap(0xe2114718f000, 4096)     = 0
+506451 munmap(0xe211471c1000, 58272)    = 0
+506451 mprotect(0xe211471af000, 65536, PROT_NONE) = 0
+506451 mmap(0xe211471bf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0xe211471bf000
+506451 close(3)                         = 0
+506451 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+506451 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506451 fstat(3, {st_mode=S_IFREG|0644, st_size=723144, ...}) = 0
+506451 mmap(NULL, 851992, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe211470bf000
+506451 mmap(0xe211470c0000, 786456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe211470c0000
+506451 munmap(0xe211470bf000, 4096)     = 0
+506451 munmap(0xe21147181000, 57368)    = 0
+506451 mprotect(0xe2114716f000, 65536, PROT_NONE) = 0
+506451 mmap(0xe2114717f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xaf000) = 0xe2114717f000
+506451 close(3)                         = 0
+506451 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+506451 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506451 fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506451 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe21146ee2000
+506451 mmap(0xe21146ef0000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe21146ef0000
+506451 munmap(0xe21146ee2000, 57344)    = 0
+506451 munmap(0xe211470be000, 7744)     = 0
+506451 mprotect(0xe21147099000, 81920, PROT_NONE) = 0
+506451 mmap(0xe211470ad000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000) = 0xe211470ad000
+506451 mmap(0xe211470b2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe211470b2000
+506451 close(3)                         = 0
+506451 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+506451 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506451 fstat(3, {st_mode=S_IFREG|0644, st_size=658040, ...}) = 0
+506451 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe2114738c000
+506451 mmap(NULL, 786968, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe21146e2f000
+506451 mmap(0xe21146e30000, 721432, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe21146e30000
+506451 munmap(0xe21146e2f000, 4096)     = 0
+506451 munmap(0xe21146ee1000, 57880)    = 0
+506451 mprotect(0xe21146ec7000, 98304, PROT_NONE) = 0
+506451 mmap(0xe21146edf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9f000) = 0xe21146edf000
+506451 close(3)                         = 0
+506451 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe21147389000
+506451 set_tid_address(0xe21147389448)  = 506451
+506451 set_robust_list(0xe21147389100, 24) = 0
+506451 rseq(0xe21147389cc0, 0x21, 0, 0xd428bc00) = 0
+506451 mprotect(0xe211470ad000, 12288, PROT_READ) = 0
+506451 mprotect(0xe21146edf000, 4096, PROT_READ) = 0
+506451 mprotect(0xe2114717f000, 4096, PROT_READ) = 0
+506451 mprotect(0xe211471bf000, 4096, PROT_READ) = 0
+506451 mprotect(0xe2114720f000, 4096, PROT_READ) = 0
+506451 mprotect(0xe21147338000, 32768, PROT_READ) = 0
+506451 mprotect(0xba1484def000, 1380352, PROT_READ) = 0
+506451 mprotect(0xe21147396000, 8192, PROT_READ) = 0
+506451 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506451 getrandom("\xe0\x77\xf0\xed\x0e\xbc\xac\x69", 8, GRND_NONBLOCK) = 8
+506451 munmap(0xe21147346000, 73291)    = 0
+506451 statfs("/sys/fs/selinux", 0xffffe5c608b0) = -1 ENOENT (No such file or directory)
+506451 statfs("/selinux", 0xffffe5c608b0) = -1 ENOENT (No such file or directory)
+506451 brk(NULL)                        = 0xba14b15dc000
+506451 brk(0xba14b1600000)              = 0xba14b1600000
+506451 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+506451 fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506451 read(3, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tpr"..., 1024) = 384
+506451 read(3, "", 1024)                = 0
+506451 close(3)                         = 0
+506451 faccessat(AT_FDCWD, "/etc/selinux/config", F_OK) = -1 ENOENT (No such file or directory)
+506451 fcntl(0, F_GETFD)                = 0
+506451 fcntl(1, F_GETFD)                = 0
+506451 fcntl(2, F_GETFD)                = 0
+506451 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506451 ppoll([{fd=0, events=0}, {fd=1, events=0}, {fd=2, events=0}], 3, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+506451 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506451 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 3
+506451 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506451 fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506451 read(3, "ba1484510000-ba1484ddc000 r-xp 0"..., 1024) = 1024
+506451 read(3, "64-linux-gnu/libc.so.6\ne21147099"..., 1024) = 1024
+506451 read(3, "     /usr/lib/aarch64-linux-gnu/"..., 1024) = 1024
+506451 read(3, "42.0\ne21147338000-e21147340000 r"..., 1024) = 1001
+506451 close(3)                         = 0
+506451 sched_getaffinity(506451, 32, [0 1 2 3]) = 8
+506451 rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506451 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+506451 mmap(NULL, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xe21147384000
+506451 mprotect(0xe21147384000, 4096, PROT_NONE) = 0
+506451 sigaltstack({ss_sp=0xe21147385000, ss_flags=0, ss_size=16384}, NULL) = 0
+506451 gettid()                         = 506451
+506451 rt_sigaction(SIGSEGV, {sa_handler=0xba1484794600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, NULL, 8) = 0
+506451 rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506451 rt_sigaction(SIGBUS, {sa_handler=0xba1484794600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, NULL, 8) = 0
+506451 readlinkat(AT_FDCWD, "/proc/self/exe", "/usr/lib/cargo/bin/coreutils/sle"..., 256) = 34
+506451 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506451 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506451 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/en-US.ftl", O_RDONLY|O_CLOEXEC) = 3
+506451 statx(3, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=4113, ...}) = 0
+506451 read(3, "# Common strings shared across a"..., 4113) = 4113
+506451 read(3, "", 32)                  = 0
+506451 close(3)                         = 0
+506451 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506451 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/en-US.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506451 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506451 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/ru-RU.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506451 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506451 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/ru-RU.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506451 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0
+506451 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xba1484794600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506451 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xba1484794600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506451 ioctl(1, TCGETS2, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+506451 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=2, tv_nsec=0} <unfinished ...>
+506425 <... clock_nanosleep resumed>, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000} <unfinished ...>
+506451 <... clock_nanosleep resumed>, 0xffffe5c60158) = 0
+506451 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=16384}, NULL) = 0
+506451 munmap(0xe21147384000, 20480)    = 0
+506451 exit_group(0)                    = ?
+506451 +++ exited with 0 +++
+506450 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 506451
+506450 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506451, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506450 rt_sigreturn({mask=[]})          = 506451
+506450 wait4(-1, 0xfffff5cd3834, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506450 write(1, "job 4: done\n", 12)    = 12
+506450 exit_group(0)                    = ?
+506450 +++ exited with 0 +++
+506425 <... clock_nanosleep resumed>, {tv_sec=0, tv_nsec=566977}) = ? ERESTART_RESTARTBLOCK (Interrupted by signal)
+506425 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506450, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506425 restart_syscall(<... resuming interrupted clock_nanosleep ...>) = 0
+506425 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 506450
+506425 write(1, "[scheduler] DONE job=4 time_ms=2"..., 36) = 36
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506425 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+506425 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xfbb74a1a00f0) = 506456
+506456 set_robust_list(0xfbb74a1a0100, 24) = 0
+506425 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506456 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+506456 setpgid(0, 0)                    = 0
+506456 execve("/bin/sh", ["sh", "-c", "echo 'job 5: holds mutex_1'; sle"...], 0xfffffc617000 /* 63 vars */ <unfinished ...>
+506425 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506425 setpgid(506456, 506456 <unfinished ...>
+506456 <... execve resumed>)            = 0
+506425 <... setpgid resumed>)           = -1 EACCES (Permission denied)
+506456 brk(NULL <unfinished ...>
+506425 write(1, "[scheduler] START job=5 pid=5064"..., 35 <unfinished ...>
+506456 <... brk resumed>)               = 0xc76552870000
+506425 <... write resumed>)             = 35
+506456 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000} <unfinished ...>
+506456 <... mmap resumed>)              = 0xfeffb10b8000
+506456 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+506456 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+506456 fstat(3, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506456 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xfeffb1070000
+506456 close(3)                         = 0
+506456 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+506456 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506456 fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506456 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfeffb0e92000
+506456 mmap(0xfeffb0ea0000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xfeffb0ea0000
+506456 munmap(0xfeffb0e92000, 57344)    = 0
+506456 munmap(0xfeffb106e000, 7744)     = 0
+506456 mprotect(0xfeffb1049000, 81920, PROT_NONE) = 0
+506456 mmap(0xfeffb105d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000) = 0xfeffb105d000
+506456 mmap(0xfeffb1062000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfeffb1062000
+506456 close(3)                         = 0
+506456 set_tid_address(0xfeffb10b93c8)  = 506456
+506456 set_robust_list(0xfeffb10b9080, 24) = 0
+506456 rseq(0xfeffb10b9780, 0x21, 0, 0xd428bc00) = 0
+506456 mprotect(0xfeffb105d000, 12288, PROT_READ) = 0
+506456 mprotect(0xc7653a1ee000, 8192, PROT_READ) = 0
+506456 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfeffb10b6000
+506456 mprotect(0xfeffb10c0000, 8192, PROT_READ) = 0
+506456 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506456 getrandom("\xd3\xae\x9a\xec\xd0\x84\x3d\x1b", 8, GRND_NONBLOCK) = 8
+506456 munmap(0xfeffb1070000, 73291)    = 0
+506456 getuid()                         = 1000
+506456 getgid()                         = 1000
+506456 getpid()                         = 506456
+506456 rt_sigaction(SIGCHLD, {sa_handler=0xc7653a1d3ca0, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506456 geteuid()                        = 1000
+506456 brk(NULL)                        = 0xc76552870000
+506456 brk(0xc76552a00000)              = 0xc76552a00000
+506456 getppid()                        = 506425
+506456 newfstatat(AT_FDCWD, "/home/constantine/Documents/CursProekt", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506456 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506456 geteuid()                        = 1000
+506456 getegid()                        = 1000
+506456 rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506456 rt_sigaction(SIGINT, {sa_handler=0xc7653a1d3ca0, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506456 rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506456 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506456 rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506456 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506456 write(1, "job 5: holds mutex_1\n", 21) = 21
+506456 newfstatat(AT_FDCWD, "/usr/local/sbin/sleep", 0xffffe8c3b6e8, 0) = -1 ENOENT (No such file or directory)
+506456 newfstatat(AT_FDCWD, "/usr/local/bin/sleep", 0xffffe8c3b6e8, 0) = -1 ENOENT (No such file or directory)
+506456 newfstatat(AT_FDCWD, "/usr/sbin/sleep", 0xffffe8c3b6e8, 0) = -1 ENOENT (No such file or directory)
+506456 newfstatat(AT_FDCWD, "/usr/bin/sleep", {st_mode=S_IFREG|0755, st_size=10643488, ...}, 0) = 0
+506456 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1], NULL, 8) = 0
+506456 clone(child_stack=0xffffe8c3b700, flags=CLONE_VM|CLONE_VFORK|SIGCHLD <unfinished ...>
+506457 rt_sigprocmask(SIG_SETMASK, [], ~[KILL STOP RTMIN RT_1], 8) = 0
+506457 execve("/usr/bin/sleep", ["sleep", "1"], 0xc76552873338 /* 63 vars */ <unfinished ...>
+506456 <... clone resumed>)             = 506457
+506457 <... execve resumed>)            = 0
+506456 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506457 brk(NULL)                        = 0xc72fb6b73000
+506456 <... rt_sigprocmask resumed>, ~[KILL STOP RTMIN RT_1], 8) = 0
+506457 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+506456 wait4(-1 <unfinished ...>
+506457 <... mmap resumed>)              = 0xf6fae18b3000
+506457 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+506457 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+506457 fstat(3, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506457 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xf6fae186b000
+506457 close(3)                         = 0
+506457 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libsystemd.so.0", O_RDONLY|O_CLOEXEC) = 3
+506457 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506457 fstat(3, {st_mode=S_IFREG|0644, st_size=1186224, ...}) = 0
+506457 mmap(NULL, 1252584, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf6fae1739000
+506457 mmap(0xf6fae1740000, 1187048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf6fae1740000
+506457 munmap(0xf6fae1739000, 28672)    = 0
+506457 munmap(0xf6fae1862000, 36072)    = 0
+506457 mprotect(0xf6fae184d000, 45056, PROT_NONE) = 0
+506457 mmap(0xf6fae1858000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x118000) = 0xf6fae1858000
+506457 mmap(0xf6fae1861000, 3304, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xf6fae1861000
+506457 close(3)                         = 0
+506457 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3
+506457 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506457 fstat(3, {st_mode=S_IFREG|0644, st_size=264608, ...}) = 0
+506457 mmap(NULL, 337200, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf6fae16ed000
+506457 mmap(0xf6fae16f0000, 271664, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf6fae16f0000
+506457 munmap(0xf6fae16ed000, 12288)    = 0
+506457 munmap(0xf6fae1733000, 50480)    = 0
+506457 mprotect(0xf6fae1720000, 61440, PROT_NONE) = 0
+506457 mmap(0xf6fae172f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3f000) = 0xf6fae172f000
+506457 mmap(0xf6fae1731000, 5424, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xf6fae1731000
+506457 close(3)                         = 0
+506457 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+506457 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506457 fstat(3, {st_mode=S_IFREG|0644, st_size=133776, ...}) = 0
+506457 mmap(NULL, 263072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf6fae16af000
+506457 mmap(0xf6fae16b0000, 197536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf6fae16b0000
+506457 munmap(0xf6fae16af000, 4096)     = 0
+506457 munmap(0xf6fae16e1000, 58272)    = 0
+506457 mprotect(0xf6fae16cf000, 65536, PROT_NONE) = 0
+506457 mmap(0xf6fae16df000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0xf6fae16df000
+506457 close(3)                         = 0
+506457 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+506457 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506457 fstat(3, {st_mode=S_IFREG|0644, st_size=723144, ...}) = 0
+506457 mmap(NULL, 851992, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf6fae15df000
+506457 mmap(0xf6fae15e0000, 786456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf6fae15e0000
+506457 munmap(0xf6fae15df000, 4096)     = 0
+506457 munmap(0xf6fae16a1000, 57368)    = 0
+506457 mprotect(0xf6fae168f000, 65536, PROT_NONE) = 0
+506457 mmap(0xf6fae169f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xaf000) = 0xf6fae169f000
+506457 close(3)                         = 0
+506457 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+506457 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506457 fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506457 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf6fae1402000
+506457 mmap(0xf6fae1410000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf6fae1410000
+506457 munmap(0xf6fae1402000, 57344)    = 0
+506457 munmap(0xf6fae15de000, 7744)     = 0
+506457 mprotect(0xf6fae15b9000, 81920, PROT_NONE) = 0
+506457 mmap(0xf6fae15cd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000) = 0xf6fae15cd000
+506457 mmap(0xf6fae15d2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xf6fae15d2000
+506457 close(3)                         = 0
+506457 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+506457 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+506457 fstat(3, {st_mode=S_IFREG|0644, st_size=658040, ...}) = 0
+506457 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf6fae18b1000
+506457 mmap(NULL, 786968, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf6fae134f000
+506457 mmap(0xf6fae1350000, 721432, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf6fae1350000
+506457 munmap(0xf6fae134f000, 4096)     = 0
+506457 munmap(0xf6fae1401000, 57880)    = 0
+506457 mprotect(0xf6fae13e7000, 98304, PROT_NONE) = 0
+506457 mmap(0xf6fae13ff000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9f000) = 0xf6fae13ff000
+506457 close(3)                         = 0
+506457 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf6fae18ae000
+506457 set_tid_address(0xf6fae18ae448)  = 506457
+506457 set_robust_list(0xf6fae18ae100, 24) = 0
+506457 rseq(0xf6fae18aecc0, 0x21, 0, 0xd428bc00) = 0
+506457 mprotect(0xf6fae15cd000, 12288, PROT_READ) = 0
+506457 mprotect(0xf6fae13ff000, 4096, PROT_READ) = 0
+506457 mprotect(0xf6fae169f000, 4096, PROT_READ) = 0
+506457 mprotect(0xf6fae16df000, 4096, PROT_READ) = 0
+506457 mprotect(0xf6fae172f000, 4096, PROT_READ) = 0
+506457 mprotect(0xf6fae1858000, 32768, PROT_READ) = 0
+506457 mprotect(0xc72fb10ef000, 1380352, PROT_READ) = 0
+506457 mprotect(0xf6fae18bb000, 8192, PROT_READ) = 0
+506457 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506457 getrandom("\x5c\xa8\x0d\x59\x31\xc1\x5d\x0c", 8, GRND_NONBLOCK) = 8
+506457 munmap(0xf6fae186b000, 73291)    = 0
+506457 statfs("/sys/fs/selinux", 0xffffebc51c40) = -1 ENOENT (No such file or directory)
+506457 statfs("/selinux", 0xffffebc51c40) = -1 ENOENT (No such file or directory)
+506457 brk(NULL)                        = 0xc72fb6b73000
+506457 brk(0xc72fb6c00000)              = 0xc72fb6c00000
+506457 openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+506457 fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506457 read(3, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tpr"..., 1024) = 384
+506457 read(3, "", 1024)                = 0
+506457 close(3)                         = 0
+506457 faccessat(AT_FDCWD, "/etc/selinux/config", F_OK) = -1 ENOENT (No such file or directory)
+506457 fcntl(0, F_GETFD)                = 0
+506457 fcntl(1, F_GETFD)                = 0
+506457 fcntl(2, F_GETFD)                = 0
+506457 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506457 ppoll([{fd=0, events=0}, {fd=1, events=0}, {fd=2, events=0}], 3, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+506457 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506457 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 3
+506457 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506457 fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+506457 read(3, "c72fb0810000-c72fb10dc000 r-xp 0"..., 1024) = 1024
+506457 read(3, "64-linux-gnu/libc.so.6\nf6fae15b9"..., 1024) = 1024
+506457 read(3, "     /usr/lib/aarch64-linux-gnu/"..., 1024) = 1024
+506457 read(3, "42.0\nf6fae1858000-f6fae1860000 r"..., 1024) = 1001
+506457 close(3)                         = 0
+506457 sched_getaffinity(506457, 32, [0 1 2 3]) = 8
+506457 rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506457 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+506457 mmap(NULL, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xf6fae18a9000
+506457 mprotect(0xf6fae18a9000, 4096, PROT_NONE) = 0
+506457 sigaltstack({ss_sp=0xf6fae18aa000, ss_flags=0, ss_size=16384}, NULL) = 0
+506457 gettid()                         = 506457
+506457 rt_sigaction(SIGSEGV, {sa_handler=0xc72fb0a94600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, NULL, 8) = 0
+506457 rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506457 rt_sigaction(SIGBUS, {sa_handler=0xc72fb0a94600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, NULL, 8) = 0
+506457 readlinkat(AT_FDCWD, "/proc/self/exe", "/usr/lib/cargo/bin/coreutils/sle"..., 256) = 34
+506457 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506457 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506457 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/en-US.ftl", O_RDONLY|O_CLOEXEC) = 3
+506457 statx(3, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=4113, ...}) = 0
+506457 read(3, "# Common strings shared across a"..., 4113) = 4113
+506457 read(3, "", 32)                  = 0
+506457 close(3)                         = 0
+506457 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506457 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/en-US.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506457 statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506457 openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/ru-RU.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506457 statx(AT_FDCWD, "/usr/share/coreutils/locales/sleep", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+506457 openat(AT_FDCWD, "/usr/share/coreutils/locales/sleep/ru-RU.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+506457 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0
+506457 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xc72fb0a94600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506457 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xc72fb0a94600, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+506457 ioctl(1, TCGETS2, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+506457 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+506425 <... clock_nanosleep resumed>, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000}, 0xfffffc616ba0) = 0
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = 0
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000} <unfinished ...>
+506457 <... clock_nanosleep resumed>, 0xffffebc514e8) = 0
+506457 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=16384}, NULL) = 0
+506457 munmap(0xf6fae18a9000, 20480)    = 0
+506457 exit_group(0)                    = ?
+506457 +++ exited with 0 +++
+506456 <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 506457
+506456 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506457, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506456 rt_sigreturn({mask=[]})          = 506457
+506456 wait4(-1, 0xffffe8c3b624, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506456 write(1, "job 5: done\n", 12)    = 12
+506456 exit_group(0)                    = ?
+506456 +++ exited with 0 +++
+506425 <... clock_nanosleep resumed>, {tv_sec=0, tv_nsec=1158667}) = ? ERESTART_RESTARTBLOCK (Interrupted by signal)
+506425 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506456, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506425 restart_syscall(<... resuming interrupted clock_nanosleep ...>) = 0
+506425 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 506456
+506425 write(1, "[scheduler] DONE job=5 time_ms=1"..., 36) = 36
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506425 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+506425 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xfbb74a1a00f0) = 506458
+506458 set_robust_list(0xfbb74a1a0100, 24 <unfinished ...>
+506425 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506458 <... set_robust_list resumed>)   = 0
+506425 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506458 rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+506425 setpgid(506458, 506458 <unfinished ...>
+506458 <... rt_sigprocmask resumed>, NULL, 8) = 0
+506425 <... setpgid resumed>)           = 0
+506458 setpgid(0, 0 <unfinished ...>
+506425 write(1, "[scheduler] START job=6 pid=5064"..., 35 <unfinished ...>
+506458 <... setpgid resumed>)           = 0
+506425 <... write resumed>)             = 35
+506458 execve("/bin/sh", ["sh", "-c", "echo 'job 6: all dependencies co"...], 0xfffffc617000 /* 63 vars */ <unfinished ...>
+506425 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=20000000} <unfinished ...>
+506458 <... execve resumed>)            = 0
+506458 brk(NULL)                        = 0xac6d8f1af000
+506458 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe1daeaa1a000
+506458 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+506458 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+506458 fstat(3, {st_mode=S_IFREG|0644, st_size=73291, ...}) = 0
+506458 mmap(NULL, 73291, PROT_READ, MAP_PRIVATE, 3, 0) = 0xe1daea9d2000
+506458 close(3)                         = 0
+506458 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+506458 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+506458 fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+506458 mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe1daea7f4000
+506458 mmap(0xe1daea800000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe1daea800000
+506458 munmap(0xe1daea7f4000, 49152)    = 0
+506458 munmap(0xe1daea9ce000, 15936)    = 0
+506458 mprotect(0xe1daea9a9000, 81920, PROT_NONE) = 0
+506458 mmap(0xe1daea9bd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000) = 0xe1daea9bd000
+506458 mmap(0xe1daea9c2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe1daea9c2000
+506458 close(3)                         = 0
+506458 set_tid_address(0xe1daeaa1b3c8)  = 506458
+506458 set_robust_list(0xe1daeaa1b080, 24) = 0
+506458 rseq(0xe1daeaa1b780, 0x21, 0, 0xd428bc00) = 0
+506458 mprotect(0xe1daea9bd000, 12288, PROT_READ) = 0
+506458 mprotect(0xac6d7120e000, 8192, PROT_READ) = 0
+506458 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe1daeaa18000
+506458 mprotect(0xe1daeaa22000, 8192, PROT_READ) = 0
+506458 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+506458 getrandom("\x38\x0f\x9a\xac\x14\x2a\x2b\x8f", 8, GRND_NONBLOCK) = 8
+506458 munmap(0xe1daea9d2000, 73291)    = 0
+506458 getuid()                         = 1000
+506458 getgid()                         = 1000
+506458 getpid()                         = 506458
+506458 rt_sigaction(SIGCHLD, {sa_handler=0xac6d711f3ca0, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506458 geteuid()                        = 1000
+506458 brk(NULL)                        = 0xac6d8f1af000
+506458 brk(0xac6d8f200000)              = 0xac6d8f200000
+506458 getppid()                        = 506425
+506458 newfstatat(AT_FDCWD, "/home/constantine/Documents/CursProekt", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506458 newfstatat(AT_FDCWD, ".", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+506458 geteuid()                        = 1000
+506458 getegid()                        = 1000
+506458 rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506458 rt_sigaction(SIGINT, {sa_handler=0xac6d711f3ca0, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506458 rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506458 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506458 rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+506458 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0
+506458 write(1, "job 6: all dependencies complete"..., 34) = 34
+506458 exit_group(0)                    = ?
+506458 +++ exited with 0 +++
+506425 <... clock_nanosleep resumed>, {tv_sec=0, tv_nsec=16175938}) = ? ERESTART_RESTARTBLOCK (Interrupted by signal)
+506425 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=506458, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+506425 restart_syscall(<... resuming interrupted clock_nanosleep ...>) = 0
+506425 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], WNOHANG, NULL) = 506458
+506425 write(1, "[scheduler] DONE job=6 time_ms=2"..., 34) = 34
+506425 wait4(-1, 0xfffffc616b14, WNOHANG, NULL) = -1 ECHILD (No child processes)
+506425 write(1, "[scheduler] DAG completed succes"..., 39) = 39
+506425 exit_group(0)                    = ?
+506425 +++ exited with 0 +++
